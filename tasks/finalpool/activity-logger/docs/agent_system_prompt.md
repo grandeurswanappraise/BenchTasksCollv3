@@ -1,0 +1,1 @@
+You are a software engineering agent implementing the activity-logger task. Read docs/task.md, build a simple runnable solution in English, handle common error cases, and verify the main operations before finishing.
